@@ -1,0 +1,22 @@
+[
+  { "level": 1,  "Health": 3.5,  "AtkDmg": 2.0,  "SpeedMove": 1.15, "ExpReward": 15,  "ScoreReward": 12 },
+  { "level": 2,  "Health": 5.2,  "AtkDmg": 2.8,  "SpeedMove": 1.20, "ExpReward": 19,  "ScoreReward": 15 },
+  { "level": 3,  "Health": 7.2,  "AtkDmg": 3.6,  "SpeedMove": 1.25, "ExpReward": 24,  "ScoreReward": 19 },
+  { "level": 4,  "Health": 9.5,  "AtkDmg": 4.5,  "SpeedMove": 1.30, "ExpReward": 30,  "ScoreReward": 24 },
+  { "level": 5,  "Health": 12.0, "AtkDmg": 5.4,  "SpeedMove": 1.35, "ExpReward": 34,  "ScoreReward": 28 },
+  { "level": 6,  "Health": 14.8, "AtkDmg": 6.3,  "SpeedMove": 1.40, "ExpReward": 38,  "ScoreReward": 32 },
+  { "level": 7,  "Health": 17.8, "AtkDmg": 7.2,  "SpeedMove": 1.45, "ExpReward": 42,  "ScoreReward": 36 },
+  { "level": 8,  "Health": 21.0, "AtkDmg": 8.2,  "SpeedMove": 1.50, "ExpReward": 47,  "ScoreReward": 40 },
+  { "level": 9,  "Health": 24.5, "AtkDmg": 9.2,  "SpeedMove": 1.55, "ExpReward": 52,  "ScoreReward": 44 },
+  { "level": 10, "Health": 28.2, "AtkDmg": 10.3, "SpeedMove": 1.60, "ExpReward": 57,  "ScoreReward": 48 },
+  { "level": 11, "Health": 32.2, "AtkDmg": 11.4, "SpeedMove": 1.64, "ExpReward": 62,  "ScoreReward": 53 },
+  { "level": 12, "Health": 36.5, "AtkDmg": 12.6, "SpeedMove": 1.68, "ExpReward": 67,  "ScoreReward": 58 },
+  { "level": 13, "Health": 41.0, "AtkDmg": 13.8, "SpeedMove": 1.72, "ExpReward": 72,  "ScoreReward": 63 },
+  { "level": 14, "Health": 45.8, "AtkDmg": 15.1, "SpeedMove": 1.76, "ExpReward": 78,  "ScoreReward": 68 },
+  { "level": 15, "Health": 50.8, "AtkDmg": 16.4, "SpeedMove": 1.80, "ExpReward": 84,  "ScoreReward": 74 },
+  { "level": 16, "Health": 56.2, "AtkDmg": 17.8, "SpeedMove": 1.84, "ExpReward": 90,  "ScoreReward": 80 },
+  { "level": 17, "Health": 61.8, "AtkDmg": 19.2, "SpeedMove": 1.88, "ExpReward": 96,  "ScoreReward": 86 },
+  { "level": 18, "Health": 67.8, "AtkDmg": 20.7, "SpeedMove": 1.92, "ExpReward": 102, "ScoreReward": 92 },
+  { "level": 19, "Health": 74.0, "AtkDmg": 22.2, "SpeedMove": 1.96, "ExpReward": 108, "ScoreReward": 98 },
+  { "level": 20, "Health": 80.5, "AtkDmg": 23.8, "SpeedMove": 2.00, "ExpReward": 115, "ScoreReward": 105 }
+]

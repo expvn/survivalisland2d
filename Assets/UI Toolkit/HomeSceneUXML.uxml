@@ -1,0 +1,9 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/HomeSceneUSS.uss?fileID=7433441132597879392&amp;guid=29d9bb17dfbcae9499b9f0839977da0b&amp;type=3#HomeSceneUSS" />
+    <ui:VisualElement name="Background" style="background-image: url(&quot;project://database/Assets/Import/Background.jpg?fileID=2800000&amp;guid=73cc3a6a78d05f44fa580336e9fd5e98&amp;type=3#Background&quot;); background-color: rgba(0, 0, 0, 0); -unity-background-image-tint-color: rgb(255, 255, 255); flex-grow: 1; -unity-font-definition: url(&quot;project://database/Assets/Import/Metamorphous-Regular.ttf?fileID=12800000&amp;guid=f9e0606a2cbb14447bf405ee339f890d&amp;type=3#Metamorphous-Regular&quot;);">
+        <ui:Label text="Endless Trigger" name="Title" style="font-size: 150px; -unity-text-align: upper-center; margin-top: 10%; -unity-font-style: bold; color: rgb(255, 185, 0); -unity-text-outline-width: 2px; -unity-text-outline-color: rgb(0, 0, 0); margin-bottom: 10%;" />
+        <ui:Button text="Play" name="play" class="button" />
+        <ui:Button text="Option" name="option" class="button" />
+        <ui:Button text="Exit" name="exit" class="button" />
+    </ui:VisualElement>
+</ui:UXML>

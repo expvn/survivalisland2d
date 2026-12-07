@@ -1,0 +1,28 @@
+.button {
+    align-self: center;
+    width: 500px;
+    height: 120px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 48px;
+    -unity-font-definition: url("project://database/Assets/Import/Undead%20Survivor/Fonts/neodgm.ttf?fileID=12800000&guid=e715fcabbb6163e48b780b3b92979f8e&type=3#neodgm");
+    background-color: rgb(224, 224, 224);
+    border-top-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    border-top-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+}
+
+.button:hover {
+    scale: 1.1 1.1;
+    background-color: rgb(130, 240, 255);
+}
+
+.button:active {
+    scale: 1.05 1.05;
+    background-color: rgb(22, 111, 195);
+    color: rgb(255, 255, 255);
+}
+
+.button:selected {
+}
